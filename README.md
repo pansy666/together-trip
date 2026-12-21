@@ -5,7 +5,7 @@
 ## 三种规划方式
 
 - [手动规划](https://pansy666.github.io/together-trip/#manual) 支持逐日选择地点和调整顺序。保存时只核对时间和路线。
-- [AI 偏好推荐](https://pansy666.github.io/together-trip/#preferences) 根据时段、兴趣和选点生成路线。未配置模型时用本地规则。
+- [AI 偏好推荐](https://pansy666.github.io/together-trip/#preferences) 保留自己和旅伴选的地点，参考出发地、游览时长和交通，补充同片区的景点。市内游只安排本市，省内游通常每座城市留两天左右，可按指定地点调整。未配置模型时用本地规则。
 - [小红书导入](https://pansy666.github.io/together-trip/#guide) 上传截图或粘贴正文，识别地点与天数后生成路线。也可以粘贴分享口令。遇到平台登录限制时，如果标题有足够的目的地信息，将提供明确标注的参考路线。截图在当前设备识别，接入模型后生成路线会发送文字。
 
 ## 独立助手

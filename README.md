@@ -6,7 +6,7 @@
 
 - [手动规划](https://pansy666.github.io/together-trip/#manual) 支持逐日选择地点和调整顺序。保存时只核对时间和路线。
 - [AI 偏好推荐](https://pansy666.github.io/together-trip/#preferences) 根据时段、兴趣和选点生成路线。未配置模型时用本地规则。
-- [小红书导入](https://pansy666.github.io/together-trip/#guide) 粘贴分享链接，按帖子顺序生成路线并核对后保存。如果平台限制读取，改用帖子正文。
+- [小红书导入](https://pansy666.github.io/together-trip/#guide) 上传截图或粘贴正文，识别地点与天数后生成路线。也可以粘贴分享口令。遇到平台登录限制时，如果标题有足够的目的地信息，将提供明确标注的参考路线。截图在当前设备识别，接入模型后生成路线会发送文字。
 
 ## 独立助手
 
